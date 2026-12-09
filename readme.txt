@@ -52,6 +52,10 @@ captures nothing and shows an admin notice asking for the missing build step.
 
 == Changelog ==
 
+= 0.10.1 (unreleased) =
+
+* Changed: the bundled core is required as `^0.10.1`. No change of its own otherwise: released with the family.
+
 = 0.10.0 =
 
 * Changed: the bundled core is required as `^0.10.0`. No change of its own otherwise: released with the family.
