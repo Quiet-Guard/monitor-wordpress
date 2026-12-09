@@ -4,7 +4,7 @@ Tags: monitoring, errors, exceptions, error-tracking
 Requires at least: 6.0
 Tested up to: 6.8
 Requires PHP: 8.2
-Stable tag: 0.10.0
+Stable tag: 0.10.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -52,7 +52,7 @@ captures nothing and shows an admin notice asking for the missing build step.
 
 == Changelog ==
 
-= 0.10.1 (unreleased) =
+= 0.10.1 =
 
 * Changed: the bundled core is required as `^0.10.1`. No change of its own otherwise: released with the family.
 
